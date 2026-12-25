@@ -1,0 +1,11 @@
+/target
+**/*.rs.bk
+*.swp
+*.swo
+.DS_Store
+.env
+.env.*
+*.log
+*.sock
+*.lock
+*.pid

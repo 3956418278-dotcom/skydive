@@ -1,0 +1,100 @@
+# Linux per-application shortcut map (ported from Skyfall's keymap.json).
+# Matched case-insensitively against window WM_CLASS / app name.
+
+[default]
+zoom_in = "Ctrl+equal"
+zoom_out = "Ctrl+minus"
+actual_size = "Ctrl+0"
+new_tab = "Ctrl+t"
+close_tab = "Ctrl+w"
+reopen_tab = "Ctrl+Shift+t"
+next_tab = "Ctrl+Tab"
+prev_tab = "Ctrl+Shift+Tab"
+new_window = "Ctrl+n"
+close_window = "Alt+F4"
+quit = "Ctrl+q"
+back = "Alt+Left"
+forward = "Alt+Right"
+reload = "Ctrl+r"
+find = "Ctrl+f"
+undo = "Ctrl+z"
+redo = "Ctrl+Shift+z"
+copy = "Ctrl+c"
+paste = "Ctrl+v"
+cut = "Ctrl+x"
+select_all = "Ctrl+a"
+save = "Ctrl+s"
+print = "Ctrl+p"
+address_bar = "Ctrl+l"
+
+[apps.terminal]
+classes = [
+    "konsole",
+    "gnome-terminal",
+    "terminator",
+    "kitty",
+    "alacritty",
+    "wezterm",
+    "ghostty",
+    "xfce4-terminal",
+    "tilix",
+    "foot",
+    "xterm",
+    "urxvt",
+]
+copy = "Ctrl+Shift+c"
+paste = "Ctrl+Shift+v"
+new_tab = "Ctrl+Shift+t"
+close_tab = "Ctrl+Shift+w"
+new_window = "Ctrl+Shift+n"
+find = "Ctrl+Shift+f"
+next_tab = "Ctrl+Page_Down"
+prev_tab = "Ctrl+Page_Up"
+zoom_in = "Ctrl+Shift+equal"
+zoom_out = "Ctrl+minus"
+actual_size = "Ctrl+0"
+
+[apps.browser]
+classes = [
+    "google-chrome",
+    "chromium",
+    "brave-browser",
+    "firefox",
+    "microsoft-edge",
+    "vivaldi",
+    "opera",
+    "zen",
+    "epiphany",
+]
+new_tab = "Ctrl+t"
+close_tab = "Ctrl+w"
+reopen_tab = "Ctrl+Shift+t"
+next_tab = "Ctrl+Tab"
+prev_tab = "Ctrl+Shift+Tab"
+back = "Alt+Left"
+forward = "Alt+Right"
+reload = "Ctrl+r"
+find = "Ctrl+f"
+address_bar = "Ctrl+l"
+new_window = "Ctrl+n"
+
+[apps.file_manager]
+classes = ["dolphin", "nautilus", "thunar", "nemo", "pcmanfm", "caja"]
+new_tab = "Ctrl+t"
+close_tab = "Ctrl+w"
+back = "Alt+Left"
+forward = "Alt+Right"
+reload = "F5"
+find = "Ctrl+f"
+address_bar = "Ctrl+l"
+
+[apps.editor]
+classes = ["code", "cursor", "antigravity", "codium", "zed", "sublime_text", "kate", "jetbrains"]
+new_tab = "Ctrl+n"
+close_tab = "Ctrl+w"
+next_tab = "Ctrl+Page_Down"
+prev_tab = "Ctrl+Page_Up"
+find = "Ctrl+f"
+save = "Ctrl+s"
+undo = "Ctrl+z"
+redo = "Ctrl+Shift+z"

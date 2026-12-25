@@ -1,0 +1,12 @@
+{
+  "name": "skydive",
+  "displayName": "Skydive Computer Use",
+  "version": "0.1.0",
+  "description": "Low-latency native computer-use engine with independent MPX cursor/keyboard separation, isolated sandbox routing, Set-of-Mark + AT-SPI2 perception, click-through visual guidance, pre-flight safety confirmation, and double-Space emergency stop.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Observe my current desktop and show me where the active settings controls are",
+    "Show a visual guidance overlay pointing out how to open display settings without clicking",
+    "Launch an isolated sandbox window, test typing text into it, and verify the result"
+  ]
+}

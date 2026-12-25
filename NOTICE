@@ -1,0 +1,4 @@
+Skydive incorporates architectural concepts and interaction patterns inspired by
+Skyfall (https://github.com/PycKamil/skyfall), licensed under the MIT License
+(Copyright (c) 2026 Kamil Pyć), adapted and re-implemented in Rust for Linux X11
+(AT-SPI2, XInput2 MPX, MIT-SHM, X11 DAMAGE, Xephyr, and Freedesktop desktop entries).

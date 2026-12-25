@@ -1,0 +1,14 @@
+[package]
+name = "skydive-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio = { version = "1.43", default-features = false, features = ["sync"] } # archgate: allow dep.forbidden - KillSwitchPort exposes tokio::sync::broadcast::Receiver for async emergency-stop fanout
+toml.workspace = true

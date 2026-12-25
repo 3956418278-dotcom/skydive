@@ -1,0 +1,152 @@
+[emergency_stop]
+double_space_window_ms = 280
+
+[sandbox]
+resolution = [1440, 900]
+idle_timeout_secs = 600
+
+[perception]
+max_image_edge = 1280
+image_format = "jpeg"
+jpeg_quality = 78
+max_screenshot_bytes = 90000
+default_settle_ms = 180
+settle_timeout_ms = 2500
+a11y_max_nodes = 400
+a11y_max_depth = 28
+a11y_budget_ms = 450
+max_snapshot_history = 3
+tree_cache_idle_ms = 2000
+tree_cache_active_ms = 10000
+
+[routing]
+default_mode = "main"
+user_typing_quiet_ms = 1500
+
+[cursor]
+style = "tag"
+glide = true
+scale = 1.0
+
+[local_planner]
+enabled = false
+base_url = "http://127.0.0.1:11434/v1"
+model = "auto"
+allow_remote = false
+disable_thinking = true
+timeout_ms = 6000
+connect_timeout_ms = 150
+max_tokens = 512
+
+[safety]
+acting_policy = "always"
+approval_ttl_secs = 120
+confirm_code_editor_steps = false
+block_app_escape_keys = false
+dangerous_command_patterns = [
+    '(?i)\brm\s+-[a-zA-Z]*r[a-zA-Z]*f',
+    '(?i)\brm\s+-[a-zA-Z]*f[a-zA-Z]*r',
+    '(?i)\bsudo\b',
+    '(?i)\bmkfs(\.[a-z0-9]+)?\b',
+    '(?i)\bdd\s+if=',
+    '(?i)(curl|wget)[^|]*\|\s*(sh|bash|zsh)\b',
+    '(?i)\bgit\s+push\b[^;|&]*(--force|-f\b)',
+    '(?i)\b(shutdown|reboot|poweroff|halt)\b',
+    '(?i)\bchmod\s+-R\s+777\b',
+    '(?i)\bsystemctl\s+(stop|disable|mask)\b',
+]
+dangerous_label_patterns = [
+    '(?i)\bdelete\s+permanently\b',
+    '(?i)\bempty\s+trash\b',
+    '(?i)\buninstall\b',
+    '(?i)\bformat\s+(disk|drive|partition)\b',
+    '(?i)\b(pay\s+now|checkout|purchase|place\s+order|confirm\s+transfer|wire\s+transfer|buy\s+now)\b',
+    '(?i)\b(publish|send\s+message|send\s+email|merge\s+pull\s+request|deploy\s+to\s+prod)\b',
+    '(?i)\b(erase|wipe|factory\s+reset|reset\s+all)\b',
+    '永久删除',
+    '彻底删除',
+    '清空回收站',
+    '格式化',
+    '确认支付',
+    '立即支付',
+    '确认付款',
+    '确认转账',
+    '提交订单',
+    '立即购买',
+    '确认发送',
+    '立即发布',
+    '卸载',
+]
+permission_label_patterns = [
+    '(?i)^(allow|grant|authorize|authorise|permit|approve|trust)(\s|$)',
+    '^(允许|授权|信任|同意授权)',
+]
+dialog_risk_patterns = [
+    '(?i)\b(permanently\s+delete|cannot\s+be\s+undone|irreversible|erase|wipe|format|uninstall|empty\s+trash|overwrite|discard\s+unsaved|factory\s+reset|send\s+this|confirm\s+payment|charge\s+your)\b',
+    '(永久删除|无法撤销|无法恢复|不可恢复|清空回收站|格式化|彻底删除|放弃未保存|确认支付|确认转账)',
+]
+protected_window_classes = [
+    "KeePassXC",
+    "1Password",
+    "Bitwarden",
+    "org.kde.kwalletmanager5",
+    "kwalletd5",
+    "kwalletd6",
+    "polkit-kde-authentication-agent-1",
+    "polkit-gnome-authentication-agent-1",
+    "gcr-prompter",
+    "pinentry",
+    "ssh-askpass",
+]
+system_prompt_classes = [
+    "polkit-kde-authentication-agent-1",
+    "polkit-gnome-authentication-agent-1",
+    "lxqt-policykit-agent",
+    "gcr-prompter",
+    "pinentry",
+    "kwalletd5",
+    "kwalletd6",
+    "ssh-askpass",
+]
+secret_app_classes = [
+    "keepassxc",
+    "1password",
+    "bitwarden",
+    "kwalletmanager",
+    "protonpass",
+    "enpass",
+    "lastpass",
+]
+terminal_classes = [
+    "konsole",
+    "gnome-terminal",
+    "terminator",
+    "kitty",
+    "alacritty",
+    "wezterm",
+    "ghostty",
+    "xfce4-terminal",
+    "tilix",
+    "foot",
+    "xterm",
+]
+chat_mail_classes = [
+    "thunderbird",
+    "kmail",
+    "geary",
+    "evolution",
+    "slack",
+    "discord",
+    "telegram",
+    "wechat",
+    "signal",
+    "element",
+]
+code_editor_classes = [
+    "code",
+    "cursor",
+    "codium",
+    "zed",
+    "jetbrains",
+    "kate",
+]
